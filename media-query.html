@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media query</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+        .food{
+            border: 2px solid tomato;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .food img{
+            width: 100%;
+        }
+        /* smaller device */
+         @media screen and (max-width:576px) {
+            .container{
+                grid-template-columns: repeat(1, 1fr);
+            }
+         }
+         /* medium device */
+         @media screen and (min-width:576px) and (max-width:992px) {
+            .container{
+                grid-template-columns: repeat(2, 1fr);
+            }
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 1</h3>
+            <p>price: $100</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo animi mollitia ducimus ullam perspiciatis cupiditate libero quis esse. Magni, perspiciatis.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 2</h3>
+            <p>price: $200</p>
+            <p>Unde vel tenetur quae rerum laborum, explicabo corporis iure doloremque facere voluptas est quas quos accusantium, blanditiis consequuntur soluta assumenda!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 3</h3>
+            <p>price: $300</p>
+            <p>Velit totam consequuntur, fugiat beatae odio, neque commodi ullam culpa cupiditate esse sed, libero omnis. Blanditiis ipsum voluptatem vel autem!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 4</h3>
+            <p>price: $400</p>
+            <p>Laborum temporibus magni pariatur, consequuntur deserunt non architecto nam commodi iure, recusandae ad molestias error vitae repellat asperiores. Placeat, explicabo!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 5</h3>
+            <p>price: $500</p>
+            <p>Ut, quidem! Minima esse laborum optio deleniti inventore hic? Officiis debitis ad laborum ipsum temporibus nobis non necessitatibus, aspernatur vitae.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 6</h3>
+            <p>price: $600</p>
+            <p>Quisquam saepe non asperiores minus aperiam nemo corporis, assumenda, enim cumque consectetur itaque blanditiis ab ex dolores voluptatibus dicta similique!</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 7</h3>
+            <p>price: $700</p>
+            <p>Laborum, culpa ea quis aut eum dolorem vero eligendi dolore maxime ab omnis impedit earum inventore nobis accusantium. Non, dolorum.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 8</h3>
+            <p>price: $800</p>
+            <p>Recusandae cum tenetur earum possimus maxime ducimus beatae molestias, debitis a ipsa, sapiente labore totam illo! Labore, beatae dignissimos. Asperiores.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 9</h3>
+            <p>price: $900</p>
+            <p>Cumque numquam suscipit sequi sed aliquid dolore expedita non quaerat possimus quae quisquam, provident, iusto qui dicta quo eos nostrum.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 10</h3>
+            <p>price: $1000</p>
+            <p>Accusamus aliquam tempore explicabo sint minima. Aperiam asperiores eveniet iure, vitae deserunt exercitationem magni sint amet distinctio ducimus tenetur quaerat.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 11</h3>
+            <p>price: $1100</p>
+            <p>Impedit libero voluptatum quo aliquid eum delectus sint saepe. Porro blanditiis dolores fugit mollitia ratione ducimus explicabo deleniti labore voluptate.</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="food">
+            <img src="pizza.png" alt="">
+            <h3>Food Item - 12</h3>
+            <p>price: $1200</p>
+            <p>Porro corrupti ex incidunt natus magnam eaque dignissimos nemo ratione dicta voluptates debitis quia sint autem velit, beatae fugiat accusamus!</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>
